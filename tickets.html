@@ -1,0 +1,214 @@
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>3M/voltios</title>
+
+    <!-- Importamos libreria Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Linkeamos archivo CSS personalizado -->
+    <link rel="stylesheet" href="css/estilos.css">
+    <!-- Icono que aparece en la tab del navegador -->
+    <link rel="shortcut icon" href="imgs/3mvoltios_webicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Baumans&display=swap" rel="stylesheet">
+  </head>
+
+  <body>
+    <header>
+      <!-- 
+        Navbar de Bootstrap:
+        "navbar-expand-lg": la barra se expande en pantallas grandes y se colapsa en celus,
+        "navbar-dark bg-dark": colores oscuros para que el icon hamburguesa sea visible
+      -->
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid align-items-center">
+
+          <!-- Logo / Marca -->
+          <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <img src="imgs/logo.png" alt="Logo" width="120" height="50">
+          </a>
+
+          <!-- Botón hamburguesa que aparece en celu / navegador ancho reducido -->
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Mostrar navegación">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- 
+            Menu colapsable:
+            Se abre/cierra con el boton hamburguesa en celu,
+            navbar se muestra expandida en pantallas grandes
+          -->
+          <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+            <ul class="navbar-nav mx-lg-auto">
+              <!-- <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li> -->
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+              <!-- <li class="nav-item"><a class="nav-link" href="artistas.html">Artistas</a></li> -->
+              <li class="nav-item"><a class="nav-link" href="#">Artistas</a></li>
+              <!-- <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li> -->
+              <li class="nav-item"><a class="nav-link" href="#">Tienda</a></li>
+              <!-- <li class="nav-item"><a class="nav-link" href="info.html">Información</a></li> -->
+              <li class="nav-item"><a class="nav-link" href="#">Información</a></li>
+            </ul>
+
+            <!-- boton de tickets dentro del collapse para que tambien se adapte al mobile -->
+            <div class="ms-lg-3 mt-3 mt-lg-0">
+              <!-- <a id="boton" class="btn btn-primary" href="tickets.html">Comprar tickets</a> -->
+              <a id="boton" class="btn btn-primary" href="#">Comprar tickets</a>
+            </div>
+          </div>
+
+        </div>
+      </nav>
+    </header>
+
+    <section class="tickets-section text-white" id="tickets">
+      <div class="background-image">
+        <img src="imgs/pogogg.jpg" alt="festival banner" class="imagen-banner1">
+      </div>
+
+      <div class="container py-5 position-relative">
+        <h2 class="display-2 fw-bold text-center mb-5 title-glow">Únete a 3 Voltios</h2>
+
+        <div class="row g-4 justify-content-center">
+          <!-- Card 1 -->
+          <div class="col-12 col-md-3">
+            <div class="ticket-card glass h-100">
+              <div class="ticket-header">
+                <h3 class="mb-1">Acceso General 1 día</h3>
+              </div>
+              <div class="ticket-body">
+                <ul>
+                  <li>Acceso a los 4 escenarios</li>
+                  <li>Mapa del Festival</li>
+                  <li>Food trucks & mercado</li>
+                </ul>
+              </div>
+              <div class="p-3">
+                <a href="#buy-general" class="btn btn-outline-light w-100">Obtener Tickets</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-12 col-md-3">
+            <div class="ticket-card glass h-100 featured">
+              <div class="ticket-header">
+                <h3 class="mb-1">Acceso 1 día VIP</h3>
+              </div>
+              <div class="ticket-body">
+                <ul>
+                  <li>Tour detrás de escena</li>
+                  <li>Acceso rápido y estacionamiento gratis</li>
+                  <li>Salón y bar VIP</li>
+                </ul>
+              </div>
+              <div class="p-3">
+                <a href="#buy-vip" class="btn btn-outline-light w-100">Obtener VIP</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-12 col-md-3">
+            <div class="ticket-card glass h-100">
+              <div class="ticket-header">
+                <h3 class="mb-1">Acceso General 3 días</h3>
+              </div>
+              <div class="ticket-body">
+                <ul>
+                  <li>Acceso a todos los escenarios de los 3 días</li>
+                  <li>Mapa de actividades del Festival día a día</li>
+                  <li>Food trucks & mercado</li>
+                </ul>
+              </div>
+              <div class="p-3">
+                <a href="#buy-general" class="btn btn-outline-light w-100">Obtener Tickets</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-12 col-md-3">
+            <div class="ticket-card glass h-100 featured">
+              <div class="ticket-header">
+                <h3 class="mb-1">Acceso 3 días VIP</h3>
+              </div>
+              <div class="ticket-body">
+                <ul>
+                  <li>Tour detrás de escena</li>
+                  <li>Acceso rápido, estacionamiento gratis</li>
+                  <li>Salón, bar y actividades VIP</li>
+                </ul>
+              </div>
+              <div class="p-3">
+                <a href="#buy-vip" class="btn btn-outline-light w-100">Obtener VIP</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <!-- <form action="gracias.html" method="get"> -->
+      <form action="#" method="get">
+        <fieldset>
+          <legend>Dejanos tu consulta</legend>
+          <div>
+            <label for="nombre">Nombre<span>*</span></label>
+            <input type="text" name="nombre" id="nombre">
+          </div>
+          <div>
+            <label for="apellido">Apellido</label>
+            <input type="text" name="apellido" id="apellido">
+          </div>
+          <div>
+            <label for="numero">Documento de identidad</label>
+            <input type="number" name="numero" id="numero">
+          </div>
+          <div>
+            <label for="correo">Correo Electrónico</label>
+            <input type="email" name="correo" id="correo">
+          </div>
+          <div>
+            <label for="numero">Telefono</label>
+            <input type="number" name="numero" id="numero">
+          </div>  
+          <div>
+            <label for="comentario">Comentarios</label>
+            <input type="text" id="comentario" name="comentario" maxlength="100" class="comentario">
+          </div>
+          <div>
+            <input type="submit">
+          </div>
+        </fieldset>
+      </form>
+    </section>
+
+    <footer class="border-top py-4 mt-5">
+      <div class="container d-flex flex-wrap justify-content-between align-items-center">
+
+        <!-- Texto de derechos reservados -->
+        <p class="col-md-4 mb-0 text-white">
+          © 2025 Voltage Festival. Todos los derechos reservados. Donde la Electrónica se encuentra con el Rock.
+        </p>
+
+        <!-- Enlaces secundarios del footer -->
+        <ul class="nav col-md-4 justify-content-end">
+          <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Privacidad</a></li>
+          <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Términos y condiciones</a></li>
+          <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Contacto</a></li>
+          <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Botón de arrepentimiento</a></li>
+          <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Sobre nosotros</a></li>
+        </ul>
+      </div>
+    </footer>
+  
+    <!-- JS de bootstrap, para que funcione el boton hamburguesa en navbar responsive -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+  </html>

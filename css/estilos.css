@@ -1,0 +1,611 @@
+/* paleta de colores (del moodboard de canva) {
+  #f8f3fc casi blanco
+  #fee4a9 amarillito
+  #ec274f rojo
+  #d2e416 verde manzana
+  #14172f casi negro - rgb(20, 23, 47)
+} */
+
+body{
+  background: #14172f;
+  font-family: "Quicksand", sans-serif;
+}
+
+.title-glow{
+  font-family: TanHeadline, sans-serif;
+}
+
+.banner {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  overflow: hidden;
+}
+
+.hero-gradient-overlay
+{
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 70% 40% at center,
+    rgba(0, 0, 0, 0),
+    rgba(20, 23, 47, 1)
+  );
+}
+
+.imagen-banner {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.texto-banner {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 2em;
+  font-weight: bold;
+  background-color: rgba(0,0,0,0.5);
+  padding: 50px 0px;
+  border-radius: 8px;
+}
+
+.quicksand-fonttexto {
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.baumans-fonttitulo {
+  font-family: "Baumans", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: TanHeadline;
+  src: url("../fonts/TanHeadline.otf");
+}
+
+#boton, #boton-mobile {
+  color: #14172f !important;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background-color: #d2e416 !important;  /* naranja */
+  border-color: #fee4a9 !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #fee4a9 !important; /* más oscuro al hover */
+  border-color: #fee4a9 !important;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #14172f !important;  /* fondo */
+}
+
+.navbar .nav-link {
+  color: #fee4a9 !important;             /* enlaces */
+  font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+  color: #ec274f !important;           /* cambia al pasar el mouse */
+}
+
+/* Logo de navbar */
+.navbar-brand {
+  color: white !important;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.comprarticketbanner {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  overflow: hidden;
+  
+}
+
+/*headertickets*/
+.comprarticketbanner1 {
+  position: relative;
+  width: 100%;
+  min-height: 100vh; /* ajusta la altura del banner */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Imagen como fondo detrás pagina tickets */
+
+/* SECCIÓN GENERAL */
+.tickets-section {
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+}
+
+/* IMAGEN DE FONDO */
+.background-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.imagen-banner1 {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.4); /* oscurece un poco para que se vean las cards */
+}
+
+/* CONTENEDOR DE LAS CARDS */
+.tickets-section .container {
+  position: relative;
+  z-index: 1; /* Hace que las cards estén arriba de la imagen */
+}
+
+/* CARDS */
+.ticket-card {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  padding: 1.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: #fff;
+}
+
+.ticket-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.ticket-card.featured .p-3 a {
+  border: 2px solid #ffd86b; /* dorado suave */
+  color: #ffd86b;
+  background: transparent;
+  font-weight: 700;
+  box-shadow: 0 0 12px rgba(255, 216, 107, 0.35);
+  transition: all 0.3s ease;
+}
+
+.ticket-card.featured .p-3 a:hover {
+  background: rgba(255, 216, 107, 0.15);
+  border-color: #ffe9a0; /* dorado más claro */
+  color: #fff;
+  box-shadow: 0 0 18px rgba(255, 216, 107, 0.55);
+  transform: translateY(-2px);
+}
+
+.ticket-header h3 {
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+.ticket-body {
+  flex-grow: 1;
+}
+
+.ticket-body ul {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+.ticket-body li {
+  margin-bottom: 0.5rem;
+  color: #ddd;
+}
+
+.featured {
+  border: 2px solid #fff;
+}
+/* Footer */
+footer {
+  background-color: #14172f !important;
+}
+
+footer a {
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #fee4a9 !important;
+}
+
+footer, footer p, footer a, footer .nav-link {
+  color: #fff !important;
+}
+
+/* estilo hero banner */
+  .hero-banner{
+  position: relative;
+  padding: 8rem 0 6rem;
+  min-height: 80vh;
+   background:
+    linear-gradient(180deg, rgba(20,23,47,0.85) 0%, rgba(20,23,47,0.6) 40%, rgba(20,23,47,0.92) 100%),
+    url("../imgs/hero.jpg") center/cover no-repeat fixed; 
+  display: flex;
+  align-items: center;
+}
+
+.title-glow{
+  text-shadow: 0 6px 24px rgba(0,0,0,0.45);
+  letter-spacing: 1px;
+}
+
+.subtitle-glow{
+  text-shadow: 0 3px 12px rgba(0,0,0,0.35);
+  max-width: 58ch;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.glass{
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 1rem;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  box-shadow: 0 6px 24px rgba(0,0,0,0.50);
+  width: fit-content;
+}
+
+.hero-cta{
+  padding-top: 0.95rem;
+  padding-bottom: 0.95rem;
+  border-radius: 0.9rem;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+}
+
+.hero-grid .col-12{
+  display: flex;
+  justify-content: space-around;
+}
+
+@media (max-width: 576px){
+  .hero-banner{
+    padding: 6rem 0 4rem;
+    min-height: 60vh;
+    background-attachment: scroll;
+  }
+}
+
+/* boton header en pantallas pequeñas */
+@media (max-width: 992px){
+  #boton{
+    margin-left: 0;
+    margin-top: 0.75rem;
+  }
+}
+
+/* seccion generos */
+.genres-section{
+  background: linear-gradient(180deg, #14172f 0%, #1c1f44 100%);
+  align-items: center;
+  padding-top: 8rem;
+  padding-bottom: 8rem;
+}
+
+.genres-section .genre-card{
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 400px;
+  border-radius: 1rem;
+  text-align: center;
+}
+
+.genres-section .genre-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 8px 30px rgba(255,255,255,0.15);
+}
+
+.genres-section h2{
+  letter-spacing: 2px;
+  margin-bottom: 4rem;
+  text-transform: uppercase;
+}
+
+.genre-card h3{
+  letter-spacing: 1px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.genre-card p{
+  color: rgba(255,255,255,0.85);
+}
+
+@media (max-width: 768px){
+  .genres-section h2{
+    font-size: 2.5rem;
+  }
+}
+
+/* seccion headliners */
+.headliners-section{
+  padding-top: 8rem;
+  padding-bottom: 8rem;
+}
+
+.artist-card{
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.artist-media{
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.artist-media img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transform: scale(1.02);
+  transition: transform 0.4s ease;
+}
+
+.artist-card:hover .artist-media img{
+  transform: scale(1.08);
+}
+
+.artist-overlay-title{
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
+  font-weight: 800;
+  font-size: clamp(1.25rem, 3.5vw, 2rem);
+  letter-spacing: 1px;
+  color: #fff;
+  text-shadow: 0 6px 22px rgba(0,0,0,0.6);
+  background: rgba(0,0,0,0.35);
+  padding: 0.35rem 0.6rem;
+  border-radius: 0.5rem;
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+}
+
+.artist-meta h3{
+  font-size: 1.25rem;
+  letter-spacing: 0.5px;
+}
+
+.text-muted-artist{
+  color: rgba(255,255,255,0.7);
+}
+
+@media (max-width: 768px){
+  .headliners-section h2{
+    font-size: 2.5rem;
+  }
+}
+
+/* seccion experiencia inmersiva */
+.immersive-section{
+  position: relative;
+  height: 100vh;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  padding: 8rem 0;
+  background:
+    linear-gradient(180deg, rgba(16,18,37,0.8) 0%, rgba(16,18,37,0.75) 40%, rgba(16,18,37,0.92) 100%),
+    url("../imgs/stage.jpg") center/cover no-repeat fixed;
+}
+
+.experiencia-inmersiva-gradient-overlay{
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 70% 40% at center,
+    rgba(0, 0, 0, 0),
+    rgba(20, 23, 47, 1)
+  );
+}
+
+.comprarticket-gradient-overlay{
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 90% 50% at center,
+    rgba(0, 0, 0, 0),
+    rgba(20, 23, 47, 1)
+  );
+}
+
+.experiencia-inmersiva-list{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  list-style: none;
+}
+
+.experiencia-inmersiva-list li{
+  max-width: 200px;
+  width: 100%;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 0.9rem;
+  padding: 1rem 1rem;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  padding-bottom: 27px;
+}
+
+.row-experiencia-inmersiva {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+
+.experiencia-inmersiva-list li span{
+  font-weight: 600px;
+  font-size: medium;
+}
+
+/* seccion tickets */
+.hero-cta1 {
+  background: transparent;
+  border: 2px solid #d2e416; /* color del borde */
+  color: #d2e416;            /* color del texto */
+  transition: all 0.3s ease;
+}
+
+.hero-cta1:hover {
+  background: #fee4a9;
+  color: #000; /* texto oscuro al hacer hover */
+}
+.tickets-section{
+  background: linear-gradient(180deg, #101225 0%, #0b0d1c 100%);
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+}
+
+.ticket-card{
+  display: flex;
+  flex-direction: column;
+  border-radius: 1rem;
+  overflow: hidden;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+
+
+.ticket-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+}
+
+.ticket-card .ticket-header{
+  padding: 1.25rem 1.25rem 0.75rem;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.ticket-card .ticket-body{
+  padding: 1rem 1.25rem;
+}
+
+.ticket-card ul{
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.ticket-card li{
+  margin: 0.35rem 0;
+  opacity: 0.95;
+}
+
+.ticket-card.featured{
+  outline: 2px solid rgba(255,255,255,0.25);
+  box-shadow: 0 16px 40px rgba(255,255,255,0.12);
+}
+
+.ticket-card .p-3 {
+  display: flex;
+  justify-content: center;
+}
+
+.ticket-card .p-3 a{
+  width: 70%;
+  margin: 0 auto;
+}
+
+.banner2{
+  position: relative;
+  width: 100%;
+  height: 800px;
+  overflow: hidden;
+}
+
+.imagen-banner {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 992px){
+  .experiencia-inmersiva-list{
+    grid-template-columns: 1fr;
+  }
+}
+
+/* formulario tickets.html */
+form{
+  width: 500px;
+  margin: auto;
+  background-color: #14172f ;
+  color: white;
+  padding-top: 1.5rem ;
+}
+legend{
+  font-family: tanheadline;
+  text-align: center;
+}
+label{
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+input{
+  width: 100%;
+  background-color: #f8f3fc;
+}
+form fieldset{
+  background-color: #14172f  !important;
+  padding: 5%;
+}
+input[type="submit"] {
+  background: #d2e416;
+  color: #14172f;
+  border: 2px solid #fee4a9;
+  margin: 50px auto;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.8rem;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 50%;
+  display: block;
+  transition: all 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background: #fee4a9;
+  color: #000;
+  border-color: #ec274f;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+input[type="submit"]:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.comentario {
+  width: 450px;     
+  max-width: 800px; 
+  height: 150px;
+}
